@@ -30,4 +30,7 @@
 > * the need to make a comparison or correlation between different data points
 
 #### Ways to visualize data:
+![chart type](https://github.com/maryoohhh/Cisco-Academy/blob/c3edc9992fe980fae7a331ea8dddd8a980783708/Images/Screenshot%202023-10-05%20at%2011.27.00%20PM.png)
+
+
 
